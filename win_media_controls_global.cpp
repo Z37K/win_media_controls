@@ -1,7 +1,7 @@
-// win_media_controls_v2
+﻿// win_media_controls_global
 // Ctrl+Alt+Right -> Next Track, Ctrl+Alt+Left -> Previous Track.
 //
-// Difference from v1: before sending the media key, the modifiers you are
+// Difference from win_media_controls.cpp: before sending the media key, the modifiers you are
 // physically holding (Ctrl, Alt, ...) are released, so apps listening in the
 // background (e.g. Spotify) receive a plain media key instead of
 // Ctrl+Alt+MediaKey, which they ignore.
